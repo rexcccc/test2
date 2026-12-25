@@ -472,10 +472,10 @@ public class SettingsScreen extends Screen {
         }
 
         // Current balance Y-axis pill
-        int pillY = Math.max(chartY, Math.min(chartY + chartH - 11, lastPy - 5));
-        g.fill(x + chartW + 2, pillY, x + mainW, pillY + 11, lineCol);
+        int ypillY = Math.max(chartY, Math.min(chartY + chartH - 11, lastPy - 5));
+        g.fill(x + chartW + 2, ypillY, x + mainW, ypillY + 11, lineCol);
         String yPillTxt = pt.hasBalance() ? Money.format(pt.getBalance()) : Money.formatSigned(net);
-        g.drawString(font, yPillTxt, x + chartW + 4, pillY + 2, 0xFF0A1016, false);
+        g.drawString(font, yPillTxt, x + chartW + 4, ypillY + 2, 0xFF0A1016, false);
 
         // Subtle pulsing radar ring at live tip + dino tracker
         int tipRad = 3 + (int) Math.round(pulse * 2.0);
